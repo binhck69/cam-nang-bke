@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Cẩm nang CRM BKE
+  structure:
+    - type: space
+      key: space-cam-nang-ban-hang
+      title: Cẩm nang CRM BKE
+      path: huong-dan
+      default: true
+      content:
+        directory: ./
+        language: vi
