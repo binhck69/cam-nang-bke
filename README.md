@@ -12,4 +12,4 @@ Hướng dẫn dùng phần mềm CRM của BKE, dành cho tư vấn viên, trư
 
 - Tên màn hình, nút và câu báo theo phần mềm ngày 28/11/2026.
 - Ô «Phần mềm hiện tại» ghi những chỗ phần mềm đang chạy khác thường mà bạn cần biết để làm đúng.
-- Ảnh chụp trên máy thử với hồ sơ mẫu tên "Thử Ảnh"; dữ liệu khác đã làm mờ.
+- Các lần cập nhật: xem [Có gì mới](co-gi-moi.md).
